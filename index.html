@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>تطور رقبة الإسكندرية</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Amiri&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="loader">
+  <div class="wave-text">
+    <span>المجموعة الثامنة</span>
+  </div>
+</div>
+
+<div id="main-content" style="display:none;">
+  <!-- باقي الموقع -->
+</div>
+  <header>
+    
+  <nav class="navbar">
+<div class="logo">
+  <img src="images/لوجو1.png" alt="logo" id="logoBtn">
+</div>
+
+<div class="logo-overlay" id="logoOverlay">
+  <img src="images/لوجو1.png" alt="logo" >
+</div>
+    <ul class="nav-links">
+      <li><a href="#intro">الطلاب</a></li>
+      <li><a href="#timeline">Timeline</a></li>
+      <li><a href="#map-section">الخريطة</a></li>
+      <li><a href="#contact">المصادر</a></li>
+    </ul>
+    <div class="hamburger">
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+    </div>
+  </nav>
+</header>
+
+  <section class="intro-section" id="intro">
+  <div class="overlay">
+    <div class="intro-content">
+      <h2>اعضاء مشروع التخرج</h2><ul class="student-list">
+  <li data-role="عضو ساعد ف التقارير والبرزنتيشن " >زياد حماده</li>
+  <li data-role="ليدر الفريق">ممدوح احمد</li>
+  <li data-role="مساعد ليدر  ساعد ف التقارير والاخراج النهائي والتحليلات والبرزنتيشن">يوسف عبدالله</li>
+  <li data-role="عضو ساعد ف التقارير والاخراج النهائي والبرزنتيشن">يوسف احمد</li>
+  <li data-role="عضو ساعد في التقارير والاخراج النهائي والتحليلات والبرزنتيشن ">احمد لطفي</li>
+  <li data-role="عضو ساعد ف التقارير والتحليلات ">مصطفي محمود</li>
+  <li data-role="عضو ساعد ف التقارير والاخراج النهائي ">محمد هاني</li>
+  <li data-role="عضو ">عبدالله بن احمد</li>
+  <li data-role="عضو ساعد في الاخراج النهائي والتحليلات ">مادونا مهاب</li>
+  <li data-role="عضو  ">ميرنا سامح</li>
+  <li data-role=" عضو ساعد ف التحليلات">يارا شريف</li>
+  <li data-role="عضو ساعد ف الاخراج النهائي والتحليلات ">ايه سمير</li>
+  <li data-role="عضو ساعد ف التحليلات والبرزنتيشن">نيره عادل</li>
+  <li data-role="عضو ساعد ف التقارير والاخراج النهائي ">هاجر محمد</li>
+  <li class="mena" data-role="عضو ساعد ف التقارير والاخراج النهائي  والبرزنتيشن">منه الله عزالدين</li>
+
+      </ul>
+      <p class="supervisor">تحت إشراف الدكتور: د. محمد عبدالقادر راشد </p>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<h1>التغير المورفولوجي لرقبة الإسكندرية</h1>
+
+<div class="container" id="timeline">
+
+  <div class="image-stack">
+    <img src="images/alexandria_old_map.jpeg" class="map-img" id="img1">
+    <img src="images/1 (2).png" class="map-img" id="img2">
+    <img src="images/2 (2).png" class="map-img" id="img3">
+    <img src="images/3.png" class="map-img" id="img4">
+    <img src="images/4.png" class="map-img" id="img5">
+  </div>
+
+  <p id="yearText">331 ق.م - جسر الهيبتاستاديون</p>
+
+  <input type="range" min="1" max="5" step="0.01" value="1" id="timeSlider">
+
+  <div class="timeline">
+    <span class="timeline-label">331 BC</span>
+    <span class="timeline-label">Roman</span>
+    <span class="timeline-label">Islamic</span>
+    <span class="timeline-label">Ottoman</span>
+    <span class="timeline-label">2026</span>
+    <div class="timeline-indicator" id="indicator"></div>
+  </div>
+
+</div>
+
+<div class="translate-section">
+
+  <input type="file" id="bookFile">
+  <button onclick="uploadBook()">ترجمة الكتاب</button>
+
+  <p id="status"></p>
+
+  <!-- زر التحميل بعد الترجمة -->
+  <a id="downloadTranslated" style="display:none;" target="_blank">
+    <button>تحميل الكتاب بعد الترجمة</button>
+  </a>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
